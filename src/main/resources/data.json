@@ -1,0 +1,29 @@
+{
+"version": 0,
+"model": {
+"deal": {
+"id": 1,
+"dealType": "osgop",
+"dateStart": "2024-11-04T00:00:00",
+"auto": [
+{
+"dealObjects": 1
+}
+]
+},
+"dealObjects": [
+{
+"id": 1,
+"type": "auto",
+"auto": {
+"registrationNumber": "К367ВХ797",
+"passengersQuantity": 4,
+"autoBrandName": "Skoda",
+"autoModelName": "Rapid",
+"autoYearOfIssueCode": "2020",
+"autoYearOfIssueValue": "2020-01-01"
+}
+}
+]
+}
+}
